@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-direction="02">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نوفا — عطور | أقرب من الريحة</title>
+<meta name="description" content="نوفا — بيت عطور شرقية. ست عطور معمولة على مهل، بنوتات مختارة وتغليف هادي. اطلب على واتساب.">
+<meta property="og:title" content="نوفا — أقرب من الريحة">
+<meta property="og:description" content="ست عطور شرقية معمولة على مهل. اطلب على واتساب.">
+<meta property="og:image" content="assets/cover.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&family=Almarai:wght@300;400;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-head" id="head">
+  <div class="wrap head-inner">
+
+    <a class="brand" href="#top" aria-label="نوفا">
+      <img src="assets/nova-logo-horizontal-dark.svg" alt="نوفا — NOVA">
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="فتح القائمة"
+      aria-expanded="false"
+      aria-controls="mainNav">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav" id="mainNav" aria-label="التنقل">
+      <a href="#collection">المجموعة</a>
+      <a href="#story">عن نوفا</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+
+    <button class="cart-btn" id="cartBtn" aria-label="افتح السلة">
+      <svg viewBox="0 0 24 24" width="22" height="22"
+        fill="none" stroke="currentColor" stroke-width="1.4"
+        aria-hidden="true">
+        <path d="M4 7h16l-1.3 12.2a1.6 1.6 0 0 1-1.6 1.4H6.9a1.6 1.6 0 0 1-1.6-1.4L4 7Z"/>
+        <path d="M9 7V5.6A3 3 0 0 1 12 3a3 3 0 0 1 3 2.6V7"/>
+      </svg>
+      <span class="count" id="cartCount">0</span>
+    </button>
+
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="lat">NOVA</span> &nbsp;·&nbsp; عطور</p>
+        <h1 class="hero-title">أقرب من الريحة</h1>
+        <p class="lede">ست عطور شرقية معمولة على مهل. ريحة هادية بتفضل في المكان بعد ما تمشي، وبتفضل في الذاكرة أطول.</p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#collection">اتفرج على المجموعة</a>
+          <a class="btn btn-ghost" href="#story">حكاية نوفا</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="assets/p1.jpg" alt="زجاجة عود أسود">
+      </div>
+    </div>
+  </section>
+
+  <section class="collection" id="collection">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>المجموعة</h2>
+        <p class="meta">ست عطور &nbsp;·&nbsp; 50 مل</p>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="wrap story-inner">
+      <p class="eyebrow">عن نوفا</p>
+      <h2>اللي بيفضل بعد ما تمشي</h2>
+      <p class="story-p">نوفا بدأت من فكرة بسيطة: العطر مش بس ريحة بتشمها في أول دقيقة، هو الأثر اللي بيفضل بعدها. عشان كده كل عطر عندنا مبني على نوتة أساسية تقيلة، حواليها نوتات أخف بتفتح على مهل.</p>
+      <p class="story-p">بنخلط على دفعات صغيرة، وبنسيب كل دفعة ترتاح قبل ما تتعبأ في زجاج تقيل وغطا مطفي. مفيش لمعة ولا زحمة، عشان اللي يهمنا يبقى الأثر مش الصوت.</p>
+      <ul class="values">
+        <li><span class="v-t">ثبات</span><span class="v-d">تركيز عالي، من 6 لـ 8 ساعات على الجلد</span></li>
+        <li><span class="v-t">نوتات</span><span class="v-d">مكونات شرقية معتقة، من غير كحول قاسي</span></li>
+        <li><span class="v-t">تغليف</span><span class="v-d">علبة هدية جاهزة مع كل طلب</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-inner">
+      <p class="eyebrow">تواصل</p>
+      <h2>اطلب على واتساب</h2>
+      <p class="lede small">ابعتلنا اللي عاجبك وأحنا نظبطه معاك. التوصيل لكل مصر، والدفع عند الاستلام.</p>
+      <a class="btn btn-solid" id="waBtn" href="#" target="_blank" rel="noopener">كلمنا على واتساب</a>
+      <div class="socials">
+        <a href="https://facebook.com/nova" target="_blank" rel="noopener">Facebook</a>
+        <span>·</span>
+        <a href="https://instagram.com/nova" target="_blank" rel="noopener">Instagram</a>
+        <span>·</span>
+        <a href="https://tiktok.com/@nova" target="_blank" rel="noopener">TikTok</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+
+    <img class="foot-logo"
+         src="assets/nova-logo-primary-light.svg"
+         alt="نوفا">
+
+    <p class="foot-tag">أقرب من الريحة</p>
+
+    <div class="footer-socials">
+
+      <a href="https://www.instagram.com/"
+         target="_blank"
+         rel="noopener"
+         aria-label="Instagram">
+        Instagram
+      </a>
+
+      <a href="https://www.facebook.com/"
+         target="_blank"
+         rel="noopener"
+         aria-label="Facebook">
+        Facebook
+      </a>
+
+      <a href="https://www.tiktok.com/"
+         target="_blank"
+         rel="noopener"
+         aria-label="TikTok">
+        TikTok
+      </a>
+
+    </div>
+
+    <div class="footer-line"></div>
+
+    <p class="foot-copy">
+      © <span id="year"></span> NOVA · كل الحقوق محفوظة
+    </p>
+
+  </div>
+</footer>
+
+<div class="backdrop" id="backdrop" hidden></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="السلة">
+  <div class="drawer-head">
+    <h3>السلة</h3>
+    <button class="icon-btn" id="closeDrawer" aria-label="اقفل السلة">×</button>
+  </div>
+  <div class="drawer-items" id="drawerItems"></div>
+  <div class="drawer-foot">
+    <div class="total-row"><span>الإجمالي</span><strong id="total">0 ج.م</strong></div>
+    <a class="btn btn-solid full" id="orderBtn" href="#" target="_blank" rel="noopener">اطلب على واتساب</a>
+    <p class="note">الدفع عند الاستلام · التوصيل خلال 2–4 أيام</p>
+  </div>
+</aside>
+
+<script src="main.js"></script>
+
+<script>
+  const menuToggle = document.getElementById('menuToggle');
+  const mainNav = document.getElementById('mainNav');
+
+  menuToggle.addEventListener('click', () => {
+    const isOpen = mainNav.classList.toggle('is-open');
+
+    menuToggle.classList.toggle('active', isOpen);
+    menuToggle.setAttribute('aria-expanded', isOpen);
+    menuToggle.setAttribute(
+      'aria-label',
+      isOpen ? 'إغلاق القائمة' : 'فتح القائمة'
+    );
+  });
+
+  mainNav.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      mainNav.classList.remove('is-open');
+      menuToggle.classList.remove('active');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'فتح القائمة');
+    });
+  });
+</script>
+</body>
+</html>
