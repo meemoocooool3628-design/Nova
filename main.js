@@ -94,7 +94,7 @@ function paint(){
   const msg = n
     ? `طلب جديد من موقع نوفا:\n${lines.join("\n")}\n\nالإجمالي: ${money(total())}\n\nالاسم:\nالعنوان:\n`
     : `مرحبا، عايز أستفسر عن عطور نوفا.`;
-  const url = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
+  const url = `https://wa.me/${01110982143}?text=${encodeURIComponent(msg)}`;
   orderBtn.setAttribute("href", url);
   waBtn.setAttribute("href", url);
   orderBtn.style.pointerEvents = n ? "auto" : "none";
